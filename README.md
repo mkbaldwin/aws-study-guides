@@ -11,4 +11,6 @@ The `makepdf.sh` script will use pandoc/latex to generate a PDF version of the d
 
 Study Guides (PDF):
 
-  * [AWS Certified Cloud Practitioner (CLF-001)](Cloud_Practitioner.pdf)
+  * [AWS Certified Cloud Practitioner (CLF-001)](./cloud-practitioner/Cloud_Practitioner.pdf)
+  * [AWS Certified Solution Architect (SAA-C03)](./solutions-architect-associate/Solutions_Architect.pdf)
+~~~~
