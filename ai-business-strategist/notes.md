@@ -137,7 +137,7 @@ Monitoring works by comparison. Live inputs and outputs are compared to a baseli
 - **Drift in bias** → Behavior across groups changes. Fairness is a monitored property, not a one-time sign-off.
 - **Drift in factors that carry the decision** → Relative influence of different inputs shifts.
  
-★ **An AI initiative carries an ongoing operating commitment. A business case that only funds the build is incomplete.**
+**An AI initiative carries an ongoing operating commitment. A business case that only funds the build is incomplete.**
  
 ### Classifying AI Tools and Managing Shadow AI
  
@@ -395,7 +395,7 @@ Two forces impact investment level:
 - Low impact rights or safety
 - Low confidence scores
  
-★ Oversight needed when it affects someone's rights, health, safety, finances, etc.
+Oversight needed when it affects someone's rights, health, safety, finances, etc.
  
 ### Safeguards
  
